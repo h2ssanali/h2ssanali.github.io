@@ -338,6 +338,10 @@
       $('#pCat').textContent = w.category || '';
       $('#pBlurb').textContent = w.blurb || '';
       $('#pBlurb').hidden = !w.blurb;
+      const site = (state.content && state.content.site) || {};
+      const ask = waLink(site, `مرحبا ${site.name || ''}، شفت ريل «${w.title || ''}» على موقعك وبدي ريل متله.`);
+      $('#pAsk').hidden = !ask;
+      if (ask) $('#pAsk').href = ask;
       $('#pIndex').textContent = `${pad(i + 1)}/${pad(list.length)}`;
       if (!EMBED && w.id) history.replaceState(null, '', `#w-${w.id}`);
       update();
@@ -485,6 +489,10 @@
   icons.snapchat = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c3 0 5.2 2.3 5.2 5.3v2.4c.5.2 1 .1 1.5-.1.6-.2 1.1.5.6 1-.6.5-1.6.8-2.1 1 .6 1.9 2.1 3.4 3.9 3.9.4.1.4.6 0 .8-.8.4-1.7.5-2.3.7-.2.5-.1 1.2-.7 1.2-.8 0-1.6-.4-2.7 0-1.1.4-1.8 1.6-3.4 1.6s-2.3-1.2-3.4-1.6c-1.1-.4-1.9 0-2.7 0-.6 0-.5-.7-.7-1.2-.6-.2-1.5-.3-2.3-.7-.4-.2-.4-.7 0-.8 1.8-.5 3.3-2 3.9-3.9-.5-.2-1.5-.5-2.1-1-.5-.5 0-1.2.6-1 .5.2 1 .3 1.5.1V7.8c0-3 2.2-5.3 5.2-5.3z"/></svg>';
   icons.x = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.2L1.9 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg>';
 
+  function waLink(site, text) {
+    const n = ((site && site.whatsapp) || '').replace(/[^\d]/g, '').replace(/^00/, '');
+    return n ? `https://wa.me/${n}?text=${encodeURIComponent(text)}` : '';
+  }
   const handle = (v) => v.trim().replace(/^@/, '');
   const asUrl = (v, base) => (/^https?:\/\//i.test(v.trim()) ? v.trim() : base + handle(v));
   function contact(site) {
@@ -494,8 +502,8 @@
       class: 'btn ' + (box.children.length ? 'btn--ghost' : 'btn--amber'), href,
       target: /^https?:/.test(href) ? '_blank' : false, rel: 'noopener',
     }, icon + `<span>${label}</span>`));
-    const wa = (site.whatsapp || '').replace(/[^\d]/g, '').replace(/^00/, '');
-    if (wa) add(`https://wa.me/${wa}?text=${encodeURIComponent(`مرحبا ${site.name || ''}، شفت أعمالك وحابب نشتغل على ريل.`)}`, 'واتساب', icons.whatsapp);
+    const wa = waLink(site, `مرحبا ${site.name || ''}، شفت أعمالك وحابب نشتغل على ريل.`);
+    if (wa) add(wa, 'واتساب', icons.whatsapp);
     if ((site.instagram || '').trim()) add(asUrl(site.instagram, 'https://instagram.com/'), 'إنستغرام', icons.instagram);
     if ((site.tiktok || '').trim()) add(asUrl(site.tiktok, 'https://www.tiktok.com/@'), 'تيك توك', icons.tiktok);
     if ((site.youtube || '').trim()) add(asUrl(site.youtube, 'https://www.youtube.com/@'), 'يوتيوب', icons.youtube);
@@ -549,16 +557,19 @@
   /* ------------------------------------------------------------ timeline */
   const timeline = (() => {
     const clipsBox = $('#tlClips'), head = $('#playhead'), tcEl = $('#tlTc'), finalTc = $('#finalTc');
-    let segs = [], docH = 1, ticking = false;
+    let segs = [], docH = 1, ticking = false, compact = false;
     const REEL = 59 + 23 / FPS; // the page is a one-minute reel
 
     function build() {
       const secs = $$('main > section[data-clip]').filter((s) => !s.hidden);
       docH = document.documentElement.scrollHeight;
+      compact = matchMedia('(max-width: 560px)').matches; // phones: equal slots so every label fits
       clipsBox.innerHTML = '';
-      segs = secs.map((s) => {
+      const n = secs.length;
+      segs = secs.map((s, k) => {
         const top = s.offsetTop, h = s.offsetHeight;
-        const a = el('a', { class: 'tl__clip', href: `#${s.id}`, 'aria-label': s.dataset.clip, style: `inset-inline-start:${(top / docH) * 100}%;width:calc(${(h / docH) * 100}% - 3px)` }, `<span>${esc(s.dataset.clip)}</span>`);
+        const box = compact ? [k / n, 1 / n] : [top / docH, h / docH];
+        const a = el('a', { class: 'tl__clip', href: `#${s.id}`, 'aria-label': s.dataset.clip, style: `inset-inline-start:${box[0] * 100}%;width:calc(${box[1] * 100}% - 3px)` }, `<span>${esc(s.dataset.clip)}</span>`);
         clipsBox.appendChild(a);
         return { a, top, h };
       });
@@ -571,10 +582,17 @@
       const y = scrollY, vh = innerHeight;
       const prog = Math.min(1, Math.max(0, y / Math.max(1, docH - vh)));
       const pos = (y + vh * prog) / docH;
-      head.style.insetInlineStart = (pos * 100) + '%';
       tcEl.textContent = tc(pos * REEL);
       const at = pos * docH;
-      segs.forEach((s) => s.a.classList.toggle('is-active', at >= s.top && at < s.top + s.h + 1));
+      let k = -1;
+      segs.forEach((s, j) => { const on = at >= s.top && at < s.top + s.h + 1; s.a.classList.toggle('is-active', on); if (on) k = j; });
+      let x = pos;
+      if (compact && segs.length) {
+        if (k < 0) k = at < segs[0].top ? 0 : segs.length - 1;
+        const s = segs[k];
+        x = (k + Math.min(1, Math.max(0, (at - s.top) / Math.max(1, s.h)))) / segs.length;
+      }
+      head.style.insetInlineStart = (x * 100) + '%';
     }
     addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
     let rt;
