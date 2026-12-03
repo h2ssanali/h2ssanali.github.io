@@ -82,19 +82,6 @@
       "before": ""
     },
     {
-      "id": "waad80f6",
-      "title": "الحصان الأسود",
-      "category": "حكايات من التاريخ",
-      "blurb": "من أين جاء وصف «الحصان الأسود»؟ رحلة من سباق خيل في القرن التاسع عشر إلى مفاجآت ملاعب اليوم.",
-      "video": "media/waad80f6.mp4",
-      "poster": "media/waad80f6.webp",
-      "preview": "media/waad80f6-loop.mp4",
-      "duration": 26.5,
-      "featured": true,
-      "hidden": false,
-      "before": ""
-    },
-    {
       "id": "w79a94c8",
       "title": "حزين، لكن صابر",
       "category": "إيمان وتأمّل",
@@ -103,19 +90,6 @@
       "poster": "media/w79a94c8.webp",
       "preview": "media/w79a94c8-loop.mp4",
       "duration": 42.0,
-      "featured": true,
-      "hidden": false,
-      "before": ""
-    },
-    {
-      "id": "wb0efe8a",
-      "title": "ضيوف في أرض الله",
-      "category": "إيمان وتأمّل",
-      "blurb": "لماذا لا نفرض قيمنا على الآخرين؟ مثال البيت والضيوف، بكولاج ورقي وملاحظات مثبّتة.",
-      "video": "media/wb0efe8a.mp4",
-      "poster": "media/wb0efe8a.webp",
-      "preview": "media/wb0efe8a-loop.mp4",
-      "duration": 43.0,
       "featured": true,
       "hidden": false,
       "before": ""
@@ -134,6 +108,71 @@
       "before": ""
     },
     {
+      "id": "w2a77ef1",
+      "title": "من تعليق إلى إعلان",
+      "category": "إعلانات وعلامات تجارية",
+      "blurb": "أكثر تعليق حصد إعجابات تحوّل إلى إعلان كامل لقطع كورولا 2001–2007.",
+      "video": "media/w2a77ef1.mp4",
+      "poster": "media/w2a77ef1.webp",
+      "preview": "media/w2a77ef1-loop.mp4",
+      "duration": 36.3,
+      "featured": false,
+      "hidden": false,
+      "before": ""
+    },
+    {
+      "id": "waad80f6",
+      "title": "الحصان الأسود",
+      "category": "حكايات من التاريخ",
+      "blurb": "من أين جاء وصف «الحصان الأسود»؟ رحلة من سباق خيل في القرن التاسع عشر إلى مفاجآت ملاعب اليوم.",
+      "video": "media/waad80f6.mp4",
+      "poster": "media/waad80f6.webp",
+      "preview": "media/waad80f6-loop.mp4",
+      "duration": 26.5,
+      "featured": true,
+      "hidden": false,
+      "before": ""
+    },
+    {
+      "id": "wb0efe8a",
+      "title": "ضيوف في أرض الله",
+      "category": "إيمان وتأمّل",
+      "blurb": "لماذا لا نفرض قيمنا على الآخرين؟ مثال البيت والضيوف، بكولاج ورقي وملاحظات مثبّتة.",
+      "video": "media/wb0efe8a.mp4",
+      "poster": "media/wb0efe8a.webp",
+      "preview": "media/wb0efe8a-loop.mp4",
+      "duration": 43.0,
+      "featured": true,
+      "hidden": false,
+      "before": ""
+    },
+    {
+      "id": "wb8160f1",
+      "title": "كم صفرك؟",
+      "category": "أسرة وحياة",
+      "blurb": "عن الرشوة والسعر الذي يبيع به الإنسان مبادئه: خمسين؟ خمسمئة؟ خمسة آلاف؟",
+      "video": "media/wb8160f1.mp4",
+      "poster": "media/wb8160f1.webp",
+      "preview": "media/wb8160f1-loop.mp4",
+      "duration": 45.1,
+      "featured": false,
+      "hidden": false,
+      "before": ""
+    },
+    {
+      "id": "wa3828ef",
+      "title": "نفس الحماية، فرق السعر",
+      "category": "إعلانات وعلامات تجارية",
+      "blurb": "إعلان تطبيق بأسلوب صانع المحتوى: عميلان، نفس الباكج، وسعران مختلفان.",
+      "video": "media/wa3828ef.mp4",
+      "poster": "media/wa3828ef.webp",
+      "preview": "media/wa3828ef-loop.mp4",
+      "duration": 16.4,
+      "featured": false,
+      "hidden": false,
+      "before": ""
+    },
+    {
       "id": "w4bafd2c",
       "title": "يوسف ما خلّى لكم حجة",
       "category": "إيمان وتأمّل",
@@ -142,32 +181,6 @@
       "poster": "media/w4bafd2c.webp",
       "preview": "media/w4bafd2c-loop.mp4",
       "duration": 47.5,
-      "featured": false,
-      "hidden": false,
-      "before": ""
-    },
-    {
-      "id": "w54fae3f",
-      "title": "تشتكي من كل شيء إلا هذا",
-      "category": "أسرة وحياة",
-      "blurb": "قائمة شكاوى زوجية طويلة، وسؤال واحد يقلب الميزان.",
-      "video": "media/w54fae3f.mp4",
-      "poster": "media/w54fae3f.webp",
-      "preview": "media/w54fae3f-loop.mp4",
-      "duration": 107.4,
-      "featured": false,
-      "hidden": false,
-      "before": ""
-    },
-    {
-      "id": "wf03b67d",
-      "title": "المطعم الجديد فاتح",
-      "category": "أسرة وحياة",
-      "blurb": "ترجمة التلميح الزوجي: رسوم وملصقات خفيفة تشرح ما لم يُقَل.",
-      "video": "media/wf03b67d.mp4",
-      "poster": "media/wf03b67d.webp",
-      "preview": "media/wf03b67d-loop.mp4",
-      "duration": 44.8,
       "featured": false,
       "hidden": false,
       "before": ""
@@ -186,27 +199,27 @@
       "before": ""
     },
     {
-      "id": "wb8160f1",
-      "title": "كم صفرك؟",
-      "category": "أسرة وحياة",
-      "blurb": "عن الرشوة والسعر الذي يبيع به الإنسان مبادئه: خمسين؟ خمسمئة؟ خمسة آلاف؟",
-      "video": "media/wb8160f1.mp4",
-      "poster": "media/wb8160f1.webp",
-      "preview": "media/wb8160f1-loop.mp4",
-      "duration": 45.1,
+      "id": "wc5d2938",
+      "title": "كامري: من كذا إلى كذا",
+      "category": "إعلانات وعلامات تجارية",
+      "blurb": "إعلان موشن جرافيك لباكج داخلية كامري 2007–2011: القطع تُقصّ وتتحرّك على الإيقاع.",
+      "video": "media/wc5d2938.mp4",
+      "poster": "media/wc5d2938.webp",
+      "preview": "media/wc5d2938-loop.mp4",
+      "duration": 36.0,
       "featured": false,
       "hidden": false,
       "before": ""
     },
     {
-      "id": "w4ba6b84",
-      "title": "حماس الساعة 2 الفجر",
+      "id": "w54fae3f",
+      "title": "تشتكي من كل شيء إلا هذا",
       "category": "أسرة وحياة",
-      "blurb": "الحماس شعور يختفي بعد عشر دقائق، والانضباط هو ما يبقى.",
-      "video": "media/w4ba6b84.mp4",
-      "poster": "media/w4ba6b84.webp",
-      "preview": "media/w4ba6b84-loop.mp4",
-      "duration": 45.0,
+      "blurb": "قائمة شكاوى زوجية طويلة، وسؤال واحد يقلب الميزان.",
+      "video": "media/w54fae3f.mp4",
+      "poster": "media/w54fae3f.webp",
+      "preview": "media/w54fae3f-loop.mp4",
+      "duration": 107.4,
       "featured": false,
       "hidden": false,
       "before": ""
@@ -225,6 +238,45 @@
       "before": ""
     },
     {
+      "id": "wf03b67d",
+      "title": "المطعم الجديد فاتح",
+      "category": "أسرة وحياة",
+      "blurb": "ترجمة التلميح الزوجي: رسوم وملصقات خفيفة تشرح ما لم يُقَل.",
+      "video": "media/wf03b67d.mp4",
+      "poster": "media/wf03b67d.webp",
+      "preview": "media/wf03b67d-loop.mp4",
+      "duration": 44.8,
+      "featured": false,
+      "hidden": false,
+      "before": ""
+    },
+    {
+      "id": "w3e639d2",
+      "title": "نوعان من أصحاب السيارات",
+      "category": "إعلانات وعلامات تجارية",
+      "blurb": "إعلان تلبيسات المقاعد: واحد يستهلك، وواحد يحافظ.",
+      "video": "media/w3e639d2.mp4",
+      "poster": "media/w3e639d2.webp",
+      "preview": "media/w3e639d2-loop.mp4",
+      "duration": 25.1,
+      "featured": false,
+      "hidden": false,
+      "before": ""
+    },
+    {
+      "id": "w4ba6b84",
+      "title": "حماس الساعة 2 الفجر",
+      "category": "أسرة وحياة",
+      "blurb": "الحماس شعور يختفي بعد عشر دقائق، والانضباط هو ما يبقى.",
+      "video": "media/w4ba6b84.mp4",
+      "poster": "media/w4ba6b84.webp",
+      "preview": "media/w4ba6b84-loop.mp4",
+      "duration": 45.0,
+      "featured": false,
+      "hidden": false,
+      "before": ""
+    },
+    {
       "id": "wf4d5af1",
       "title": "ضيوف في أرض الله — قبل وبعد",
       "category": "إيمان وتأمّل",
@@ -233,19 +285,6 @@
       "poster": "media/wf4d5af1.webp",
       "preview": "media/wf4d5af1-loop.mp4",
       "duration": 43.0,
-      "featured": false,
-      "hidden": false,
-      "before": ""
-    },
-    {
-      "id": "wc5d2938",
-      "title": "كامري: من كذا إلى كذا",
-      "category": "إعلانات وعلامات تجارية",
-      "blurb": "إعلان موشن جرافيك لباكج داخلية كامري 2007–2011: القطع تُقصّ وتتحرّك على الإيقاع.",
-      "video": "media/wc5d2938.mp4",
-      "poster": "media/wc5d2938.webp",
-      "preview": "media/wc5d2938-loop.mp4",
-      "duration": 36.0,
       "featured": false,
       "hidden": false,
       "before": ""
@@ -264,19 +303,6 @@
       "before": ""
     },
     {
-      "id": "w2a77ef1",
-      "title": "من تعليق إلى إعلان",
-      "category": "إعلانات وعلامات تجارية",
-      "blurb": "أكثر تعليق حصد إعجابات تحوّل إلى إعلان كامل لقطع كورولا 2001–2007.",
-      "video": "media/w2a77ef1.mp4",
-      "poster": "media/w2a77ef1.webp",
-      "preview": "media/w2a77ef1-loop.mp4",
-      "duration": 36.3,
-      "featured": false,
-      "hidden": false,
-      "before": ""
-    },
-    {
       "id": "w45af852",
       "title": "الشبك والعلامة",
       "category": "إعلانات وعلامات تجارية",
@@ -290,19 +316,6 @@
       "before": ""
     },
     {
-      "id": "w3e639d2",
-      "title": "نوعان من أصحاب السيارات",
-      "category": "إعلانات وعلامات تجارية",
-      "blurb": "إعلان تلبيسات المقاعد: واحد يستهلك، وواحد يحافظ.",
-      "video": "media/w3e639d2.mp4",
-      "poster": "media/w3e639d2.webp",
-      "preview": "media/w3e639d2-loop.mp4",
-      "duration": 25.1,
-      "featured": false,
-      "hidden": false,
-      "before": ""
-    },
-    {
       "id": "wa8a8582",
       "title": "طاسات تغيّر الشكل",
       "category": "إعلانات وعلامات تجارية",
@@ -313,19 +326,6 @@
       "duration": 25.1,
       "featured": false,
       "hidden": true,
-      "before": ""
-    },
-    {
-      "id": "wa3828ef",
-      "title": "نفس الحماية، فرق السعر",
-      "category": "إعلانات وعلامات تجارية",
-      "blurb": "إعلان تطبيق بأسلوب صانع المحتوى: عميلان، نفس الباكج، وسعران مختلفان.",
-      "video": "media/wa3828ef.mp4",
-      "poster": "media/wa3828ef.webp",
-      "preview": "media/wa3828ef-loop.mp4",
-      "duration": 16.4,
-      "featured": false,
-      "hidden": false,
       "before": ""
     },
     {
