@@ -260,7 +260,7 @@
       "preview": "media/w11d1b5c-loop.mp4",
       "duration": 32.1,
       "featured": false,
-      "hidden": false,
+      "hidden": true,
       "before": ""
     },
     {
@@ -286,7 +286,7 @@
       "preview": "media/w45af852-loop.mp4",
       "duration": 20.0,
       "featured": false,
-      "hidden": false,
+      "hidden": true,
       "before": ""
     },
     {
@@ -312,7 +312,7 @@
       "preview": "media/wa8a8582-loop.mp4",
       "duration": 25.1,
       "featured": false,
-      "hidden": false,
+      "hidden": true,
       "before": ""
     },
     {
@@ -338,7 +338,7 @@
       "preview": "media/w5192e5f-loop.mp4",
       "duration": 12.1,
       "featured": false,
-      "hidden": false,
+      "hidden": true,
       "before": ""
     },
     {
@@ -351,7 +351,7 @@
       "preview": "media/w780019b-loop.mp4",
       "duration": 16.9,
       "featured": false,
-      "hidden": false,
+      "hidden": true,
       "before": ""
     },
     {
