@@ -43,7 +43,7 @@
       "text": "النسب والأرقام تتحوّل لرسوم تتحرّك، فتفهم الفكرة بلمحة.",
       "clip": "media/style/numbers.mp4",
       "poster": "media/style/numbers.webp",
-      "work": "w923d580"
+      "work": "wb8160f1"
     },
     {
       "title": "أرشيف يرجع للحياة",
@@ -134,19 +134,6 @@
       "before": ""
     },
     {
-      "id": "w923d580",
-      "title": "من 50% إلى صفر بمحاضرتين",
-      "category": "إيمان وتأمّل",
-      "blurb": "تجربة دعوية تتحوّل إلى أرقام تتحرّك أمامك: من الكون الفسيح إلى نسبة تنزل حتى الصفر.",
-      "video": "media/w923d580.mp4",
-      "poster": "media/w923d580.webp",
-      "preview": "media/w923d580-loop.mp4",
-      "duration": 55.7,
-      "featured": true,
-      "hidden": false,
-      "before": ""
-    },
-    {
       "id": "w4bafd2c",
       "title": "يوسف ما خلّى لكم حجة",
       "category": "إيمان وتأمّل",
@@ -194,19 +181,6 @@
       "poster": "media/w22b09fe.webp",
       "preview": "media/w22b09fe-loop.mp4",
       "duration": 45.3,
-      "featured": false,
-      "hidden": false,
-      "before": ""
-    },
-    {
-      "id": "w0dbd026",
-      "title": "صاحب المعمولات لا المعلومات",
-      "category": "إيمان وتأمّل",
-      "blurb": "لماذا يدخل كلام بعض الناس القلب؟ التأثير لمن يعمل، لا لمن يحفظ.",
-      "video": "media/w0dbd026.mp4",
-      "poster": "media/w0dbd026.webp",
-      "preview": "media/w0dbd026-loop.mp4",
-      "duration": 44.6,
       "featured": false,
       "hidden": false,
       "before": ""

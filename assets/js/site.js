@@ -495,7 +495,7 @@
       target: /^https?:/.test(href) ? '_blank' : false, rel: 'noopener',
     }, icon + `<span>${label}</span>`));
     const wa = (site.whatsapp || '').replace(/[^\d]/g, '').replace(/^00/, '');
-    if (wa) add(`https://wa.me/${wa}`, 'واتساب', icons.whatsapp);
+    if (wa) add(`https://wa.me/${wa}?text=${encodeURIComponent(`مرحبا ${site.name || ''}، شفت أعمالك وحابب نشتغل على ريل.`)}`, 'واتساب', icons.whatsapp);
     if ((site.instagram || '').trim()) add(asUrl(site.instagram, 'https://instagram.com/'), 'إنستغرام', icons.instagram);
     if ((site.tiktok || '').trim()) add(asUrl(site.tiktok, 'https://www.tiktok.com/@'), 'تيك توك', icons.tiktok);
     if ((site.youtube || '').trim()) add(asUrl(site.youtube, 'https://www.youtube.com/@'), 'يوتيوب', icons.youtube);
